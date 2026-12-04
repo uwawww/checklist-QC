@@ -1,0 +1,72 @@
+﻿BERITA ACARA PENYELESAIAN PEKERJAAN PEMELIHARAAN GARDU INDUK
+Nomor : 621/VII/HARGI/ULTGSWG/2026
+[empty]
+[empty]
+Pada hari Jum’at tanggal Tiga Puluh Satu bulan Juli tahun Dua Ribu Dua Puluh Enam (31/07/2026) telah dilakukan kegiatan Filtering Minyak Trafo dan SLO BBVT pada :
+[empty]
+Gardu Induk:  
+Bay: 
+Waktu Mulai: 
+Waktu Selesai : 
+[empty]
+DENGAN INI MENYATAKAN BAHWA : PEKERJAAN TELAH SELESAI DILAKSANAKAN GROUNDING SUDAH DILEPAS
+PERSONIL DAN PERALATAN SUDAH AMAN BAY TRAFO #1 GIS TELING
+[empty]
+√√SIAP DINORMALKAN
+√
+√
+ SIAP DINORMALKAN DENGAN CATATAN  TIDAK SIAP DINORMALKAN
+[empty]
+Adapun Temuan Anomali Peralatan Sebagai Berikut :
+[empty]
+No.
+Peralatan
+Anomali
+Keterangan
+[empty]
+[empty]
+[empty]
+[empty]
+[empty]
+[empty]
+[empty]
+[empty]
+[empty]
+Foto eviden terlampir
+Demikian berita acara ini dibuat dengan benar dan penuh tanggung jawab. Apabila terjadi kesalahan, akan diperbaiki sebagaimana mestinya.
+[empty]
+Manado, 31 Juli 2026
+[empty]
+[empty]
+Team Leader/Koordinator Jargi
+[empty]
+(Marsel Yosua Matiri)
+Team Leader Har GI
+[empty]
+[empty]
+(Ahmad Nor Fauzy)
+Pengawas K3
+[empty]
+(Reinaldo Sualang)
+[empty]
+[empty]
+[empty]
+Mengetahui,
+Manager ULTG Sawangan
+[empty]
+[empty]
+[empty]
+(Fendy Tenda)
+[empty]
+LAMPIRAN
+[empty]
+[empty]
+
+=== TABLE STRUCTURE ===
+
+Found 1 tables
+
+--- TABLE 1 ---
+Row 1: No. | Peralatan | Anomali | Keterangan
+Row 2: (empty) | (empty) | (empty) | (empty)
+Row 3: (empty) | (empty) | (empty) | (empty)
